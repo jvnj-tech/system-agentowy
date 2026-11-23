@@ -238,8 +238,8 @@ def show_report(ticker: str, result: dict) -> None:
         st.warning(
             "Części liczb, ich opisów lub źródeł nie udało się zweryfikować; są oznaczone "
             "w tekście jako [niezweryfikowane], [niezweryfikowana interpretacja] "
-            "lub [brak źródła]. Przy liczbie, którą podaje inna wiadomość niż cytowana, "
-            "oznaczenie wskazuje numer tej wiadomości "
+            "lub [brak źródła]. Lista pod raportem wyjaśnia każde oznaczenie i wskazuje, "
+            "gdzie je sprawdzić, np. numer wiadomości, która podaje liczbę "
             f"(wersje redakcji: {result['attempts']})."
         )
     input_tokens, output_tokens = result.get("tokens", (None, None))

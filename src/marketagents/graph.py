@@ -29,6 +29,7 @@ from marketagents.coverage import coverage_note
 from marketagents.facts import FUNDAMENTAL, MACRO, TECHNICAL, Fact, FactSheet
 from marketagents.interpretation import mark_sentences, prompt_table
 from marketagents.llm import AllModelsExhausted, message_text
+from marketagents.notes import append_notes, unverified_notes
 from marketagents.verifier import SOURCE_MARKER, cite, mark_unverified, render, verify
 
 MAX_FIXES = 3
@@ -115,6 +116,7 @@ class ReportState(TypedDict, total=False):
     versions: Annotated[list[dict], operator.add]
     unverified: list[str]
     unverified_hints: dict[str, int]
+    unverified_notes: list[str]
     flagged: list[str]
     uncited: list[str]
     attempts: int
@@ -259,6 +261,9 @@ def build_graph(llm: BaseChatModel, load_data: Callable[[str], MarketData], revi
             "versions": [{"draft": state["draft"], "issues": issues}],
             "unverified": result.to_mark,
             "unverified_hints": result.news_hints,
+            "unverified_notes": unverified_notes(
+                result, facts, state.get("news", []) if has_news else []
+            ),
             "flagged": result.flagged_sentences,
             "uncited": result.uncited,
             "attempts": state.get("attempts", 0) + 1,
@@ -276,6 +281,7 @@ def build_graph(llm: BaseChatModel, load_data: Callable[[str], MarketData], revi
             # Oznaczane są liczby wpisane przez model, zanim w tekst trafią wartości z karty:
             # inaczej oznaczenie trafiłoby też do poprawnej wartości o tym samym zapisie.
             draft = mark_unverified(draft, state["unverified"], state.get("unverified_hints", {}))
+            draft = append_notes(draft, state.get("unverified_notes", []))
         # Zakres danych dopisuje kod po weryfikacji, więc jego daty nie są sprawdzane
         # jak tekst modelu.
         note = "\n\n" + coverage_note(facts, news) + "\n"
