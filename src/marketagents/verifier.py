@@ -592,14 +592,20 @@ DOUBLE_DOT = re.compile(r"(p\.\s?p\.)((?:</span>)?)\.")
 HTML_TAG = re.compile(r"(<[^>]*>)")
 
 
-def mark_unverified(rendered: str, numbers: list[str]) -> str:
-    """Oznacza liczby, których nie udało się zweryfikować (z pominięciem znaczników HTML)."""
+def mark_unverified(rendered: str, numbers: list[str], hints: dict[str, int] | None = None) -> str:
+    """Oznacza liczby, których nie udało się zweryfikować (z pominięciem znaczników HTML).
+
+    hints: numery wiadomości z listy, które podają daną liczbę, choć zdanie cytuje inną
+    wiadomość. Oznaczenie wskazuje wtedy tę wiadomość, aby użytkownik mógł sprawdzić liczbę
+    w jednym artykule zamiast przeszukiwać wszystkie źródła.
+    """
+    hints = hints or {}
     parts = HTML_TAG.split(rendered)
     for raw in sorted(set(numbers), key=len, reverse=True):
         # Bez dopasowań wewnątrz dat w rodzaju 2026-10-02 i części innej liczby („61” w „61,2”).
         pattern = re.compile(rf"(?<![\w.,])(?<!\d-){re.escape(raw)}(?![\w]|-\d|[.,]\d)")
-        parts = [
-            p if HTML_TAG.fullmatch(p) else pattern.sub(f"{raw} [niezweryfikowane]", p)
-            for p in parts
-        ]
+        marker = f"{raw} [niezweryfikowane]"
+        if raw in hints:
+            marker += f" (liczbę podaje wiadomość [{hints[raw]}])"
+        parts = [p if HTML_TAG.fullmatch(p) else pattern.sub(marker, p) for p in parts]
     return "".join(parts)
