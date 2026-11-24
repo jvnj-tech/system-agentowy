@@ -1,5 +1,5 @@
 from marketagents.facts import Fact, FactSheet
-from marketagents.verifier import mark_unverified, parse_number, render, verify
+from marketagents.verifier import mark_unverified, numbers_to_check, parse_number, render, verify
 
 FACTS = FactSheet(
     [
@@ -346,3 +346,10 @@ def test_mark_unverified_points_to_news_with_number():
         "i jest pokryta w 24 % [6]."
     )
     assert mark_unverified(text, ["24"]) == text.replace("24 %", "24 [niezweryfikowane] %")
+
+
+def test_value_after_indicator_name_is_not_cut_into_period():
+    # „2” z „21,38” nie jest parametrem wstęg Bollingera (20, 2), więc liczba zostaje cała.
+    allowed = frozenset({2, 20})
+    assert numbers_to_check("dolna wstęga Bollingera 21,38 USD", allowed) == ["21,38"]
+    assert numbers_to_check("wstęgi Bollingera (20, 2) wynoszą 21,38 USD", allowed) == ["21,38"]

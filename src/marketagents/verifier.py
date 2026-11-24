@@ -69,7 +69,8 @@ DEFAULT_ALLOWED = frozenset({2, 9, 12, 14, 20, 26, 50, 52, 200})
 # Przed jednostką czasu liczba musi być okresem z karty faktów albo oknem wskaźnika
 # („średnia z 50 sesji”), inaczej przechodziłby zmyślony okres („rośnie od 9 sesji”).
 INDICATOR_NAME = r"(?:RSI|SMA|EMA|MACD|Bollinger\w*|sygnał\w*|średni\w*)"
-PERIOD_NUMBER = r"\d+(?![.,]\d|\s*%)"
+# (?!\d) nie pozwala wziąć za okres pierwszej cyfry wartości, np. „2” z „Bollingera 21,38 USD”.
+PERIOD_NUMBER = r"\d+(?!\d)(?![.,]\d|\s*%)"
 NAMED_PERIODS = re.compile(
     rf"(?<!\w){INDICATOR_NAME}\s*(?:\(\s*\d+(?:\s*,\s*\d+)*\s*\)"
     rf"|{PERIOD_NUMBER}(?:(?:\s*,\s*|\s+(?:i|oraz)\s+){PERIOD_NUMBER})*)",
