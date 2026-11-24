@@ -297,7 +297,7 @@ def get_chat_model(
     return ModelPool(
         specs=specs,
         models=[make_model(s, settings, temperature) for s in specs],
-        state_file=settings.cache_dir / "limity_modeli.json",
+        state_file=settings.cache_dir / "model_limits.json",
     )
 
 

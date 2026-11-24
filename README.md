@@ -109,7 +109,7 @@ i `GOOGLE_API_KEY` z Google AI Studio). Darmowe plany mają limity na minutę i 
 minutowy system odczekuje na tym samym modelu, a po wyczerpaniu limitu dobowego albo przy
 dłuższym przeciążeniu serwera raport zaczyna się od nowa na następnym modelu z listy, tak
 żeby cały raport napisał jeden model. Wyczerpany model jest pomijany do czasu odnowienia
-limitu podanego przez serwer (stan w `.cache/limity_modeli.json`). Aplikacja pokazuje,
+limitu podanego przez serwer (stan w `.cache/model_limits.json`). Aplikacja pokazuje,
 który model napisał raport. Asystent pytań przełącza model przy pojedynczym pytaniu.
 Bez `LLM_MODELS` używany jest jeden model z `LLM_PROVIDER` (`GEMINI_MODEL` albo `GROQ_MODEL`).
 
