@@ -337,14 +337,10 @@ def test_dotted_company_names_do_not_end_sentence():
     )
 
 
-def test_mark_unverified_points_to_news_with_number():
-    # Zdanie cytuje [6], a liczbę 5,6 podaje wiadomość [13]: oznaczenie wskazuje [13].
+def test_mark_unverified_adds_only_marker():
+    # Wiadomość, która podaje liczbę, wskazuje lista objaśnień pod raportem, nie oznaczenie.
     text = "Dywidenda wynosi 5,6 % i jest pokryta w 24 % [6]."
-    marked = mark_unverified(text, ["5,6"], {"5,6": 13})
-    assert marked == (
-        "Dywidenda wynosi 5,6 [niezweryfikowane] (liczbę podaje wiadomość [13]) % "
-        "i jest pokryta w 24 % [6]."
-    )
+    assert mark_unverified(text, ["5,6"]) == text.replace("5,6 %", "5,6 [niezweryfikowane] %")
     assert mark_unverified(text, ["24"]) == text.replace("24 %", "24 [niezweryfikowane] %")
 
 

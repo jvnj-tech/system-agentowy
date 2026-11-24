@@ -115,7 +115,6 @@ class ReportState(TypedDict, total=False):
     # (do oceny w rozdziale z wynikami: rodzaje błędów i przykład poprawki).
     versions: Annotated[list[dict], operator.add]
     unverified: list[str]
-    unverified_hints: dict[str, int]
     unverified_notes: list[str]
     flagged: list[str]
     uncited: list[str]
@@ -260,7 +259,6 @@ def build_graph(llm: BaseChatModel, load_data: Callable[[str], MarketData], revi
             "issue_counts": [len(issues)],
             "versions": [{"draft": state["draft"], "issues": issues}],
             "unverified": result.to_mark,
-            "unverified_hints": result.news_hints,
             "unverified_notes": unverified_notes(
                 result, facts, state.get("news", []) if has_news else []
             ),
@@ -280,7 +278,7 @@ def build_graph(llm: BaseChatModel, load_data: Callable[[str], MarketData], revi
             draft = mark_sentences(draft, state.get("uncited", []), SOURCE_MARKER)
             # Oznaczane są liczby wpisane przez model, zanim w tekst trafią wartości z karty:
             # inaczej oznaczenie trafiłoby też do poprawnej wartości o tym samym zapisie.
-            draft = mark_unverified(draft, state["unverified"], state.get("unverified_hints", {}))
+            draft = mark_unverified(draft, state["unverified"])
             draft = append_notes(draft, state.get("unverified_notes", []))
         # Zakres danych dopisuje kod po weryfikacji, więc jego daty nie są sprawdzane
         # jak tekst modelu.

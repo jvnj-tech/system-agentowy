@@ -76,6 +76,6 @@ def answer_question(
         fix = prompts.QA_FIX.format(issues="\n".join(f"- {i}" for i in issues), draft=draft)
         draft = message_text(llm.invoke(prompt + "\n\n" + fix))
     flagged = result.flagged_sentences
-    marked = mark_unverified(mark_sentences(draft, flagged), result.to_mark, result.news_hints)
+    marked = mark_unverified(mark_sentences(draft, flagged), result.to_mark)
     marked = render(marked, facts)
     return Answer(cite(marked, news), verified=False)
