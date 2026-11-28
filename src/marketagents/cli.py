@@ -60,7 +60,7 @@ STEP_NAMES = {
 def load_market_data(settings, cache: DiskCache, ticker: str, ma=None):
     """Dane dla raportu. Brak klucza do źródła pomija tylko odpowiednią część analizy.
 
-    ma: okna średnich kroczących; domyślnie z ustawień (SMA_WINDOWS, EMA_WINDOW).
+    ma: okna średnich kroczących; domyślnie SMA 20/50/200 i EMA 20 (stałe).
     """
     from marketagents.graph import MarketData
 

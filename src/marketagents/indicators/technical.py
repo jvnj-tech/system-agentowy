@@ -93,14 +93,6 @@ class MovingAverages:
     def long(self) -> int:
         return self.sma[-1]
 
-    @classmethod
-    def parse(cls, sma: str, ema: str) -> MovingAverages:
-        """Okna z tekstu, np. sma="20,50,200", ema="20" (zmienne SMA_WINDOWS, EMA_WINDOW)."""
-        windows = tuple(int(x) for x in sma.split(","))
-        if len(windows) != 3:
-            raise ValueError("SMA_WINDOWS musi zawierać trzy okna, np. 20,50,200")
-        return cls(windows, int(ema))
-
 
 def compute_all(prices: pd.DataFrame, ma: MovingAverages | None = None) -> pd.DataFrame:
     """Zestaw wskaźników używany w raporcie, liczony z kolumny close."""

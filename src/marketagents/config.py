@@ -42,9 +42,7 @@ def load_settings() -> Settings:
         gemini_model=os.getenv("GEMINI_MODEL", "gemini-3.5-flash"),
         groq_model=os.getenv("GROQ_MODEL", "openai/gpt-oss-120b"),
         llm_rpm=float(os.getenv("LLM_RPM") or os.getenv("GEMINI_RPM") or "10"),
-        moving_averages=MovingAverages.parse(
-            os.getenv("SMA_WINDOWS", "20,50,200"), os.getenv("EMA_WINDOW", "20")
-        ),
+        moving_averages=MovingAverages(),
         llm_models=tuple(m.strip() for m in os.getenv("LLM_MODELS", "").split(",") if m.strip()),
         require_qualified=os.getenv("LLM_REQUIRE_QUALIFIED", "1") != "0",
         results_dir=Path(os.getenv("MARKETAGENTS_RESULTS_DIR", "wyniki")),

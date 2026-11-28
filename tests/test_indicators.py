@@ -113,9 +113,8 @@ def test_custom_moving_average_windows(close):
 def test_moving_averages_validation():
     from marketagents.indicators import MovingAverages
 
-    assert MovingAverages.parse("10, 30,150", "12") == MovingAverages((10, 30, 150), 12)
     for windows in [(50, 20, 200), (20, 20, 200), (1, 20, 200)]:
         with pytest.raises(ValueError):
             MovingAverages(windows)
     with pytest.raises(ValueError):
-        MovingAverages.parse("20,50", "20")
+        MovingAverages(ema=1)

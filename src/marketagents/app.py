@@ -213,7 +213,7 @@ def sidebar() -> tuple[str | None, bool, MovingAverages | None]:
         ticker = choice.split(" — ")[0]
         cached = ticker in st.session_state.reports
         label = "Wygeneruj raport ponownie" if cached else "Wygeneruj raport"
-        # Okna średnich kroczących z pliku .env (SMA_WINDOWS, EMA_WINDOW).
+        # Okna średnich kroczących: SMA 20/50/200 i EMA 20 (stałe).
         ma = resources()[0].moving_averages
         clicked = st.button(label, type="primary", width="stretch")
         st.caption(f"Model: {current_model()}")
