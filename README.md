@@ -9,7 +9,7 @@ Projekt powstał w ramach pracy inżynierskiej na Politechnice Wrocławskiej.
 > NASDAQ-100 companies. All numbers are computed by deterministic Python code and stored in
 > a fact sheet; the agents only reference facts (`{{rsi_14}}`), and a rule-based verifier
 > checks every number, year, period and qualitative description before the report is shown.
-> Streamlit UI with Plotly charts and a Q&A assistant, 194 unit tests, CI on GitHub Actions.
+> Streamlit UI with Plotly charts and a Q&A assistant, 208 unit tests, CI on GitHub Actions.
 
 ## Najważniejsze cechy
 
@@ -23,7 +23,7 @@ Projekt powstał w ramach pracy inżynierskiej na Politechnice Wrocławskiej.
   modelu po wyczerpaniu darmowego limitu i test kwalifikacyjny modeli.
 - **Ewaluacja:** wariant porównawczy bez karty faktów, wstrzykiwanie błędów i porównanie
   weryfikatora z modelem w roli sędziego.
-- **Jakość kodu:** 199 testów (pytest, działają bez klucza API), ruff, GitHub Actions.
+- **Jakość kodu:** 208 testów (pytest, działają bez klucza API), ruff, GitHub Actions.
 
 Technologie: Python 3.11, LangGraph, LangChain, pandas, Streamlit, Plotly, pytest, ruff, uv.
 
