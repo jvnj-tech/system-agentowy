@@ -54,8 +54,8 @@ Forma tekstu:
   i wartością, która go uzasadnia, np. „Kurs jest w trendzie spadkowym: odległość kursu od
   SMA(200) wynosi …, a średnie mają układ spadkowy”. Potem podaj tylko te
   wartości, które ten wniosek uzupełniają.
-- Nie wymieniaj wszystkich wartości z karty. Pomiń te, które nic nie wnoszą do wniosku
-  (np. poziomy wszystkich średnich i wstęg, gdy wystarczy położenie kursu względem nich).
+- Każdą wartość podawaj w zdaniu, które mówi, co z niej wynika dla spółki lub kursu.
+  Pomiń wartości, które nic nie wnoszą do wniosków.
 - Nie dopisuj „co oznacza wzrost” po każdej zmianie: kierunek widać z wartości. Ocenę
   z karty podawaj tam, gdzie coś wyjaśnia czytelnikowi.
 - Używaj krótkich nazw wielkości („przychody”, „marża netto”, „SMA(200)”) zamiast pełnych
@@ -90,18 +90,25 @@ Położenie kursu we wstęgach Bollingera i w zakresie z 52 tygodni, szerokość
 oraz położenie linii MACD względem linii sygnału opisuj zgodnie z kolumną „ocena”.
 Wstęgi węższe niż zwykle oznaczają okres niskiej zmienności kursu, a szersze niż zwykle
 okres podwyższonej zmienności; napisz to, ale bez wniosków o kierunku przyszłego ruchu.
-Układ tekstu: pierwszy akapit o trendzie (położenie kursu względem SMA(200) z odległością,
-układ średnich, zmiana kursu w ostatnim miesiącu i roku), drugi o momentum i zmienności
-(RSI, histogram MACD, szerokość wstęg, położenie kursu we wstęgach i w zakresie z 52 tygodni).
-Używaj tylko tych wartości. Nie podawaj kursów średnich, wstęg ani linii MACD i sygnału,
-bo czytelnikowi wystarczy położenie kursu względem nich (np. „kurs jest poniżej SMA(20)
-i SMA(50)”); maksimum albo minimum z 52 tygodni podaj tylko, gdy kurs jest przy nim.
-Położenie opisuj zdaniem o kursie, np. „kurs jest w górnej części zakresu z 52 tygodni”
-albo „kurs znajduje się przy dolnej wstędze Bollingera”, a nie
-„położenie … wynosi …, co oznacza …”.
-Gdy kurs jest powyżej SMA(200), ale poniżej krótszych średnich, a zmiana w ostatnim miesiącu
-jest ujemna (albo odwrotnie), napisz, że trend długoterminowy jest wzrostowy (spadkowy),
-a w krótkim terminie kurs zachowuje się przeciwnie.
+Układ tekstu: pierwszy akapit o trendzie (kurs zamknięcia na tle średnich SMA i EMA z ich
+poziomami w USD, odległość od SMA(200), układ średnich, zmiana kursu w ostatnim miesiącu
+i roku), drugi o momentum i zmienności (RSI, linia MACD na tle linii sygnału i histogram,
+wstęgi Bollingera z ich poziomami w USD i szerokością, zakres z 52 tygodni z maksimum
+i minimum).
+Pierwsze zdanie: kurs zamknięcia (podaj go tylko raz) i trend wynikający z położenia
+względem SMA(200). Zmiany kursu podaj w jednym zdaniu na końcu akapitu o trendzie.
+Poziomy średnich, wstęg i krańców zakresu podawaj w zdaniu o położeniu kursu, które od razu
+mówi, co z niego wynika, np. „kurs zamknięcia … jest powyżej SMA(200) na poziomie …, ale
+poniżej SMA(20) na poziomie … i SMA(50) na poziomie …, więc w krótkim terminie słabnie”
+albo „kurs znajduje się przy dolnej wstędze Bollingera na poziomie …, a górna wstęga
+na poziomie … wyznacza drugi kraniec przedziału”. Nie wyliczaj poziomów w osobnych
+zdaniach „X wynosi …” bez związku z kursem i nie pisz „położenie … wynosi …, co oznacza …”.
+Wartości w procentach (położenie we wstęgach i w zakresie z 52 tygodni) pomiń, gdy zdanie
+już mówi słowami, gdzie jest kurs.
+Trend długoterminowy wynika wyłącznie z położenia kursu względem SMA(200): kurs powyżej
+SMA(200) oznacza trend wzrostowy, a poniżej spadkowy. Gdy kurs jest po drugiej stronie
+krótszych średnich niż SMA(200) i zmiana w ostatnim miesiącu ma przeciwny kierunek niż trend,
+dopisz, że w krótkim terminie kurs zachowuje się przeciwnie do trendu.
 Ostatnim zdaniem zestaw sygnały: napisz, czy trend i momentum wskazują ten sam kierunek.
 Gdy RSI jest w strefie neutralnej, napisz wprost, że momentum nie daje wyraźnego sygnału,
 więc sygnał trendu nie ma potwierdzenia w momentum.
@@ -156,8 +163,8 @@ jest rekomendacją inwestycyjną.
 - W sekcji „## Wiadomości” zachowaj przy każdym zdaniu numery źródeł w nawiasach
   kwadratowych, np. [2], dokładnie tak jak w analizie wiadomości.
 - Sekcje analiz przenieś z analiz cząstkowych w całości, razem z wnioskami, i popraw je
-  tylko językowo. Nie skracaj ich do samych wartości i nie dopisuj wartości z karty, których
-  w analizie nie ma (np. poziomów średnich, wstęg albo linii MACD w USD).
+  tylko językowo. Nie skracaj ich do samych wartości i nie usuwaj podanych w nich poziomów
+  (np. średnich i wstęg w USD).
 - Zachowaj z analiz cząstkowych zestawienie sygnałów technicznych, porównanie marż, opis
   wyceny oraz przypisanie opinii autorom artykułów („według autora artykułu…”).
 - Numery wiadomości stawiaj tylko przy informacjach z artykułów; wartości z karty faktów
@@ -379,8 +386,9 @@ rentowność obligacji oznacza stopę zysku akcji niższą od rentowności oblig
 przy zobowiązaniach powyżej 70% aktywów nie świadczy samo o wysokiej rentowności,
 ROE poniżej 10% jest niskie, od 10% do 20% przeciętne, a powyżej 20% wysokie,
 C/Z poniżej 15 jest niski, od 15 do 25 umiarkowany,
-a powyżej 25 wysoki, kurs powyżej SMA(200)
-przy spadkach w krótkim terminie to trend długoterminowy wzrostowy, a RSI w strefie
+a powyżej 25 wysoki, trend długoterminowy
+wynika z położenia kursu względem SMA(200) (powyżej wzrostowy, poniżej spadkowy), także gdy
+krótsze średnie wskazują co innego, a RSI w strefie
 neutralnej oznacza brak wyraźnego sygnału momentum. Zestawienie kursu zamknięcia z karty
 z wartością godziwą albo ceną docelową z wiadomości też ma podstawę w danych.
 Odwołania {{{{id}}}} to wartości z karty faktów,
