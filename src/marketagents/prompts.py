@@ -66,7 +66,13 @@ Forma tekstu:
   treści (np. „Powyższe warunki kształtują otoczenie spółki”, „Warunki te współtworzą
   środowisko wyceny”).
 - Ocenę z karty wpleć w zdanie jako orzeczenie o kursie lub spółce („kurs jest w środku
-  przedziału”), a nie po „co oznacza” bez czasownika.
+  przedziału”), a nie po „co oznacza” bez czasownika. Nie stawiaj nazwy wskaźnika po
+  czasowniku („co odzwierciedla marża …”, „co potwierdza wskaźnik …”); nazwa wskaźnika
+  ma być podmiotem zdania z wartością („marża operacyjna wynosi …”).
+- Nie dopisuj po wartości samej definicji wskaźnika (np. „ROE wynosi …, co oznacza zysk
+  netto na każdego dolara kapitału”, „zmiana wynosi …, co wskazuje na najnowszy ruch
+  ceny”). Definicja ma służyć wnioskowi o spółce albo kursie; jeśli go nie daje, pomiń ją.
+- Każdą wartość z karty podaj w raporcie tylko raz, a każdy wniosek tylko w jednym miejscu.
 """
 
 TECHNICAL_ANALYST = (
@@ -88,7 +94,8 @@ Opisując trend:
   o przyszłym ruchu kursu,
 - pamiętaj, że średnie SMA reagują z opóźnieniem: zestaw je z miarami szybszymi
   (EMA(20), RSI, zmiana kursu w ostatnim miesiącu) i zaznacz, gdy wskazują co innego;
-  zmiana z ostatniego miesiąca pokazuje najnowszy ruch kursu, a nie trend.
+  zmiana z ostatniego miesiąca pokazuje najnowszy ruch kursu, a nie trend, więc napisz,
+  czy ten ruch jest zgodny z trendem, czy przeciwny.
 Momentum i zmienność:
 - RSI opisz wyłącznie przez jego strefę z kolumny „ocena” (strefa neutralna, wykupienie,
   wyprzedanie), bez sygnałów kupna ani sprzedaży,
@@ -128,7 +135,7 @@ po polsku o spółce {ticker} w formacie Markdown, z sekcjami w tej kolejności:
 „## Podsumowanie”, „## Analiza techniczna”, „## Analiza fundamentalna”, „## Wiadomości”,
 „## Otoczenie makroekonomiczne”, „## Ograniczenia analizy”.
 {missing}
-Podsumowanie ma 3–4 zdania i zawiera wnioski z całego raportu, a nie powtórzenie wartości:
+Podsumowanie ma 3–4 zdania bez wartości liczbowych i zawiera wnioski z całego raportu:
 kierunek i siłę sygnałów technicznych (także to, że są słabe lub niejednoznaczne), kondycję
 finansową i wycenę, najważniejszy wątek wiadomości. Gdy rok obrotowy zakończył się ponad
 6 miesięcy przed ostatnią sesją,
@@ -142,6 +149,7 @@ jest rekomendacją inwestycyjną.
   inflacja zwiększa prawdopodobieństwo podwyżek stóp). Sekcja kończy się zdaniem, które
   wiąże otoczenie ze spółką, a nie ogólnikiem.
 - Każdy wniosek podaj w raporcie jeden raz.
+- Poziomu C/Z nie nazywaj wysokim ani niskim (także w podsumowaniu), bo karta go nie ocenia.
 - Gdy wiadomość podaje inną wartość tej samej wielkości co karta (np. zmianę przychodów
   albo kursu), zaznacz przy niej, że artykuł może dotyczyć innego okresu.
 - Opinia autora artykułu, która nie zgadza się z wartościami z karty (np. ocena wyników
@@ -185,9 +193,8 @@ linii sygnału pokazuje, że ruch ceny zyskuje na sile, a poniżej, że słabnie
 do 70 to strefa neutralna; przepływy operacyjne niższe od zysku netto oznaczają, że część
 zysku nie ma pokrycia w gotówce, a wyższe, że zysk ma takie pokrycie; porównanie marż
 pokazuje, na którym etapie spółka ponosi największe koszty; ROE to zysk netto na każdego
-dolara kapitału własnego; wyższy udział zobowiązań oznacza wyższe ryzyko finansowe; wysoki
-C/Z może oznaczać przewartościowanie albo oczekiwanie większych zysków, a niski
-niedowartościowanie; wyższa stopa
+dolara kapitału własnego; wyższy udział zobowiązań oznacza wyższe ryzyko finansowe;
+C/Z pokazuje, ile inwestorzy płacą za jednego dolara rocznego zysku; wyższa stopa
 procentowa podnosi koszt finansowania i obniża bieżącą wartość przyszłych zysków; wysoka
 rentowność obligacji czyni je atrakcyjną alternatywą dla akcji; wyższa inflacja zwiększa
 prawdopodobieństwo podwyżek stóp procentowych.
@@ -204,7 +211,9 @@ następujące problemy:
 Popraw raport tak, aby je usunąć, zachowując resztę treści, kolejność sekcji i numery źródeł
 wiadomości w nawiasach kwadratowych. Zwróć pełny poprawiony raport. Zdań zgodnych
 z interpretacjami poniżej nie usuwaj, nawet jeśli dotyczy ich uwaga; popraw w nich tylko
-błędną wartość lub odwołanie.
+błędną wartość lub odwołanie. Gdy uwaga dotyczy nazwy wskaźnika stojącej po czasowniku
+(„co odzwierciedla marża …”, „co potwierdza zmiana …”), przebuduj zdanie tak, aby nazwa
+wskaźnika była podmiotem zdania z wartością („marża brutto wynosi …”).
 """
     + INTERPRETATIONS
     + """
@@ -229,8 +238,10 @@ zmianę także z poprzedniego roku obrotowego.
 Układ tekstu: pierwszy akapit o skali i dynamice (przychody i ich zmiana na tle zmiany
 z poprzedniego roku: szybciej czy wolniej, zysk netto, przepływy operacyjne na tle zysku),
 drugi o rentowności i zadłużeniu, trzeci o wycenie. Każdy akapit zacznij od wniosku.
-- Zmianę przychodów opisz jako to, czy działalność spółki się rozwija.
-- Przepływy operacyjne zestaw z zyskiem netto, bo to porównanie pozwala ocenić jakość
+- Zmianę przychodów opisz jako to, czy działalność spółki się rozwija. Gdy zysk netto
+  zmienił się w innym kierunku niż przychody, napisz to wprost w jednym zdaniu.
+- Gdy karta zawiera zarówno przepływy operacyjne, jak i zysk netto, zestaw je, bo to
+  porównanie pozwala ocenić jakość
   zysku: zysk netto jest wielkością księgową i może zawierać pozycje bez przepływu gotówki.
   Gdy przepływy są wyższe od zysku, zysk ma pokrycie w gotówce; gdy są niższe, część zysku
   nie ma takiego pokrycia.
@@ -243,13 +254,14 @@ drugi o rentowności i zadłużeniu, trzeci o wycenie. Każdy akapit zacznij od 
 - Udział zobowiązań w aktywach opisz tak: im wyższy, tym większa część majątku jest
   finansowana kapitałem obcym i tym wyższe ryzyko finansowe.
 - Przy C/Z zaznacz, że jest liczony z zysku na akcję za ostatni rok obrotowy i pokazuje,
-  ile inwestorzy płacą za jednego dolara rocznego zysku spółki. Interpretację podaj
-  w osobnym zdaniu bez odwołań do karty: wysoki C/Z może oznaczać przewartościowanie albo
-  oczekiwanie większych zysków, a niski może oznaczać niedowartościowanie. Interpretację
-  wysokiego C/Z stosuj tylko do wysokiego wskaźnika, a niskiego tylko do niskiego; gdy
-  poziom nie jest wyraźnie wysoki ani niski, pomiń interpretację. Gdy C/Z nie ma w karcie,
-  a zysk na akcję jest ujemny, napisz, że przy stracie wskaźnik C/Z nie ma interpretacji,
-  i nie oceniaj wyceny.
+  ile inwestorzy płacą za jednego dolara rocznego zysku spółki, np. „C/Z wynosi …, co
+  pokazuje, ile inwestorzy płacą za jednego dolara rocznego zysku”. Wartości C/Z nie
+  podawaj jako kwoty w USD.
+  Karta nie ocenia poziomu C/Z, więc nie nazywaj go wysokim ani niskim. Gdy C/Z nie ma
+  w karcie, a zysk na akcję jest ujemny, napisz, że przy stracie wskaźnik C/Z nie ma
+  interpretacji.
+- Nie porównuj wielkości, której nie ma w karcie (np. gdy brakuje zysku netto, nie pisz
+  o pokryciu zysku w gotówce).
 
 """
     + STYLE
