@@ -151,8 +151,8 @@ jest rekomendacją inwestycyjną.
 - Gdy wiadomość podaje wartość godziwą albo cenę docelową akcji, zestaw ją w sekcji
   wiadomości z kursem zamknięcia z karty: napisz, czy kurs jest powyżej, czy poniżej tej
   wartości, z numerem wiadomości na końcu zdania.
-- Opinia autora artykułu, która nie zgadza się z wartościami z karty (np. „słabe zyski” przy
-  dodatniej zmianie zysku netto), musi być przypisana autorowi („według autora artykułu…”).
+- Opinia autora artykułu, która nie zgadza się z wartościami z karty (np. ocena wyników
+  sprzeczna z kierunkiem zmiany w karcie), musi być przypisana autorowi („według autora artykułu…”).
 - W sekcji „## Wiadomości” zachowaj przy każdym zdaniu numery źródeł w nawiasach
   kwadratowych, np. [2], dokładnie tak jak w analizie wiadomości.
 - Sekcje analiz przenieś z analiz cząstkowych w całości, razem z wnioskami, i popraw je
@@ -222,6 +222,8 @@ drugi o rentowności i zadłużeniu, trzeci o wycenie. Każdy akapit zacznij od 
   zysku netto nie musi odpowiadać zmianie wyników samej działalności”. Nie przepisuj samej
   zasady i nie podawaj źródła tych zysków, bo karta go nie zawiera. Gdy marża netto jest
   wyraźnie niższa od operacyjnej, tego wniosku nie formułuj.
+- ROE poniżej 10% uznaj za niskie, od 10% do 20% za przeciętne, a powyżej 20% za wysokie
+  (progów nie wpisuj do tekstu). Ocena ROE w podsumowaniu musi być taka sama.
 - ROE oceniaj razem z zadłużeniem. Gdy zobowiązania przekraczają 70% aktywów, napisz, że
   kapitał własny jest mały względem majątku, więc wysokie ROE wynika w dużej części z małego
   kapitału własnego i nie świadczy samo o wysokiej rentowności. Gdy zobowiązania są niższe,
@@ -264,21 +266,21 @@ opisz po polsku najważniejsze wątki z ostatnich dni i ich możliwy wpływ na s
 - Wiadomość o innej spółce, branży lub całym rynku opisuj tylko wtedy, gdy wprost dotyczy
   {ticker}, i zaznacz, że to informacja o branży lub rynku.
 - Pomiń wiadomości, w których {ticker} pojawia się tylko marginalnie i z których nie wynika
-  nic o działalności, wynikach lub wycenie spółki, np. artykuł o kursie innej spółki, o jej
-  prezesie albo o książce. Lepiej opisać mniej wiadomości niż wszystkie.
+  nic o działalności, wynikach lub wycenie spółki, np. artykuł, którego głównym tematem jest
+  inna spółka, osoba albo wydarzenie. Lepiej opisać mniej wiadomości niż wszystkie.
 - Nie pisz zdań wstępnych ani podsumowujących bez numeru wiadomości (np. „Najważniejsze
   wątki obejmują…”); każde zdanie ma opisywać konkretną wiadomość.
 - Pomiń drobne komunikaty innych firm o integracji ich produktów z produktami {ticker}
   i podobne wzmianki bez znaczenia dla wyników spółki.
-- Artykuły komentatorskie (nagłówek z oceną, poradą, pytaniem, porównaniem „vs.”, słowami
-  „could”, „why I'd buy” albo z przypisaniem „per …”) przytaczaj wyłącznie jako opinię
-  autora („według autora artykułu…”), z numerem wiadomości, a nie jako fakt.
-- Angielskie terminy tłumacz na przyjęte polskie odpowiedniki, np. „fair value” jako
-  „wartość godziwa”, „analyst model” jako „model analityków”; nie tłumacz słowo w słowo.
+- Artykuły komentatorskie (nagłówek z oceną, poradą, pytaniem, przypuszczeniem, porównaniem
+  spółek albo z tezą przypisaną konkretnej osobie) przytaczaj wyłącznie jako opinię autora
+  („według autora artykułu…”), z numerem wiadomości, a nie jako fakt.
+- Angielskie terminy finansowe tłumacz na przyjęte polskie odpowiedniki, a nie słowo
+  w słowo.
 - Wynik modelu wyceny z artykułu (np. wartość godziwą, cenę docelową) przytocz z numerem
   wiadomości jako ocenę autora; zestawienie z kursem z innych źródeł niż artykuł pomiń.
 - Zacznij od wątków najważniejszych dla spółki (wyniki, finansowanie, inwestycje, regulacje),
-  a nie od najnowszych wiadomości. Przy informacji o finansowaniu (np. emisji obligacji) lub
+  a nie od najnowszych wiadomości. Przy informacji o finansowaniu lub
   dużych inwestycjach opisz, czego dotyczą według artykułu.
 - Liczbę z artykułu przytaczaj tylko w zdaniu z numerem tej wiadomości i w tej samej
   wartości co w źródle („sprzedaż spadła o 3% [4]”); nie przeliczaj jej ani nie zaokrąglaj
@@ -375,6 +377,7 @@ procentowy oznacza znaczące zyski spoza działalności podstawowej, wysoki C/Z 
 opartą na oczekiwaniach co do przyszłych zysków, C/Z wyższy niż 100 podzielone przez
 rentowność obligacji oznacza stopę zysku akcji niższą od rentowności obligacji, wysokie ROE
 przy zobowiązaniach powyżej 70% aktywów nie świadczy samo o wysokiej rentowności,
+ROE poniżej 10% jest niskie, od 10% do 20% przeciętne, a powyżej 20% wysokie,
 C/Z poniżej 15 jest niski, od 15 do 25 umiarkowany,
 a powyżej 25 wysoki, kurs powyżej SMA(200)
 przy spadkach w krótkim terminie to trend długoterminowy wzrostowy, a RSI w strefie
