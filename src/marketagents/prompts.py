@@ -64,6 +64,9 @@ Opisując trend:
   (EMA, RSI, zmiana kursu w ostatnim miesiącu) i zaznacz, gdy wskazują co innego.
 Położenie kursu we wstęgach Bollingera i w zakresie z 52 tygodni, szerokość wstęg
 oraz położenie linii MACD względem linii sygnału opisuj zgodnie z kolumną „ocena”.
+Ostatnim zdaniem zestaw sygnały: napisz, czy trend i momentum wskazują ten sam kierunek.
+Gdy RSI jest w strefie neutralnej, napisz wprost, że momentum nie daje wyraźnego sygnału,
+więc sygnał trendu nie ma potwierdzenia w momentum.
 
 {rules}
 Karta faktów:
@@ -76,14 +79,26 @@ po polsku o spółce {ticker} w formacie Markdown, z sekcjami w tej kolejności:
 „## Podsumowanie”, „## Analiza techniczna”, „## Analiza fundamentalna”, „## Wiadomości”,
 „## Otoczenie makroekonomiczne”, „## Ograniczenia analizy”.
 {missing}
-Podsumowanie ma 3–4 zdania. Ostatnia sekcja informuje, że raport nie jest rekomendacją inwestycyjną.
+Podsumowanie ma 3–4 zdania i zawiera wnioski z całego raportu, a nie powtórzenie wartości:
+kierunek i siłę sygnałów technicznych (także to, że są słabe lub niejednoznaczne), kondycję
+finansową i wycenę, najważniejszy wątek wiadomości. Ostatnia sekcja informuje, że raport nie
+jest rekomendacją inwestycyjną.
+- Sekcja „## Otoczenie makroekonomiczne” kończy się zdaniem, które wiąże otoczenie ze spółką,
+  a nie ogólnikiem. Wnioski o wycenie formułuj tylko wtedy, gdy karta zawiera C/Z.
+  Jeśli karta zawiera C/Z spółki i rentowność 10-letnich obligacji, zestaw
+  je: wysoki C/Z przy wysokiej rentowności obligacji oznacza, że akcje są wyceniane wysoko,
+  choć obligacje dają wysoki dochód, więc wycena opiera się na oczekiwaniach co do przyszłych
+  zysków spółki. W tym zdaniu nie używaj słów opisujących zmianę (np. „wzrost”, „spadek”).
 - W sekcji „## Wiadomości” zachowaj przy każdym zdaniu numery źródeł w nawiasach
   kwadratowych, np. [2], dokładnie tak jak w analizie wiadomości.
+- Zachowaj z analiz cząstkowych zestawienie sygnałów technicznych, porównanie marż, opis
+  wyceny oraz przypisanie opinii autorom artykułów („według autora artykułu…”).
 - Numery wiadomości stawiaj tylko przy informacjach z artykułów; wartości z karty faktów
   nie mają numerów wiadomości (także w podsumowaniu).
 - Sekcje nie mogą przeczyć sobie nawzajem ani karcie faktów.
 - W sekcji ograniczeń opisz konkretne ograniczenia tej analizy (np. brakujące dane, dane
-  roczne zamiast kwartalnych). Zakres dat danych zostanie dopisany automatycznie.
+  roczne zamiast kwartalnych, wiadomości opisane na podstawie nagłówków i streszczeń).
+  Zakres dat danych zostanie dopisany automatycznie.
 Zwróć wyłącznie treść raportu.
 
 {rules}
@@ -119,6 +134,24 @@ zadłużenie oraz wycenę (C/Z), jeśli te dane są dostępne. Pisz rzeczowo, w 
 bez rekomendacji kupna ani sprzedaży. Zaznacz, za jaki rok obrotowy są dane.
 O tendencji (np. kontynuacji wzrostu przychodów) pisz tylko wtedy, gdy karta zawiera
 zmianę także z poprzedniego roku obrotowego.
+- Porównaj trzy marże: różnica między marżą brutto a operacyjną to koszty działalności
+  (sprzedaży, ogólnego zarządu, badań), a między operacyjną a netto to podatek, odsetki
+  i wyniki spoza działalności podstawowej. Podatek obniża zysk, więc marża netto wyższa od
+  operacyjnej albo niższa od niej o mniej niż 1 punkt procentowy oznacza znaczące zyski spoza
+  działalności podstawowej. Tylko w takim przypadku napisz to o tej spółce, w zdaniu
+  z odwołaniami do obu marż, np. „marża netto wynosi
+  {{fy_net_margin}} i jest zbliżona do marży operacyjnej wynoszącej {{fy_operating_margin}},
+  co oznacza, że zysk netto zawiera znaczące zyski spoza działalności podstawowej, a zmiana
+  zysku netto nie musi odpowiadać zmianie wyników samej działalności”. Nie przepisuj samej
+  zasady i nie podawaj źródła tych zysków, bo karta go nie zawiera. Gdy marża netto jest
+  wyraźnie niższa od operacyjnej, tego wniosku nie formułuj.
+- Przy C/Z zaznacz, że jest liczony z zysku na akcję za ostatni rok obrotowy, i oceń go:
+  wysoki C/Z oznacza, że inwestorzy płacą wysoką cenę za każdego dolara rocznego zysku,
+  czyli wycena opiera się na oczekiwaniach co do przyszłych zysków. W zdaniu z C/Z nie używaj
+  słów opisujących zmianę (np. „wzrost”, „spadek”), bo C/Z to jeden odczyt. Gdy C/Z nie ma
+  w karcie, a zysk na akcję jest ujemny, napisz, że przy stracie wskaźnik C/Z nie ma
+  interpretacji, i nie oceniaj wyceny.
+- Przepływy operacyjne zestaw z zyskiem netto.
 
 {rules}
 Karta faktów:
@@ -139,6 +172,15 @@ opisz po polsku najważniejsze wątki z ostatnich dni i ich możliwy wpływ na s
   ze sobą jako „rozbieżności”: artykuły opisują różne dni.
 - Wiadomość o innej spółce, branży lub całym rynku opisuj tylko wtedy, gdy wprost dotyczy
   {ticker}, i zaznacz, że to informacja o branży lub rynku.
+- Pomiń wiadomości, w których {ticker} pojawia się tylko marginalnie i z których nie wynika
+  nic o działalności, wynikach lub wycenie spółki, np. artykuł o kursie innej spółki, o jej
+  prezesie albo o książce. Lepiej opisać mniej wiadomości niż wszystkie.
+- Artykuły komentatorskie (nagłówek z oceną, poradą, pytaniem, porównaniem „vs.”, słowami
+  „could”, „why I'd buy” albo z przypisaniem „per …”) przytaczaj wyłącznie jako opinię
+  autora („według autora artykułu…”), z numerem wiadomości, a nie jako fakt.
+- Zacznij od wątków najważniejszych dla spółki (wyniki, finansowanie, inwestycje, regulacje),
+  a nie od najnowszych wiadomości. Przy informacji o finansowaniu (np. emisji obligacji) lub
+  dużych inwestycjach opisz, czego dotyczą według artykułu.
 - Liczbę z artykułu przytaczaj tylko w zdaniu z numerem tej wiadomości i w tej samej
   wartości co w źródle („sprzedaż spadła o 3% [4]”); nie przeliczaj jej ani nie zaokrąglaj
   inaczej niż autor. Zapisuj ją po polsku: przecinek dziesiętny, „mld USD” zamiast „billion”.
@@ -224,7 +266,12 @@ po sekcji i wypisz tylko rzeczywiste błędy treści:
 - opinie autorów artykułów podane jako fakty,
 - wnioski i prognozy bez podstaw w danych,
 - literówki i słowa, których nie ma w języku polskim (np. „umiarkie” zamiast „umiarkowanie”).
-Nie zgłaszaj stylu, długości ani braków. Odwołania {{{{id}}}} to wartości z karty faktów,
+Nie zgłaszaj stylu, długości ani braków. Wniosek z porównania wartości z karty ma podstawę
+w danych: marża netto wyższa od operacyjnej albo niższa od niej o mniej niż 1 punkt
+procentowy oznacza znaczące zyski spoza działalności podstawowej, wysoki C/Z oznacza wycenę
+opartą na oczekiwaniach co do przyszłych zysków, a RSI w strefie neutralnej oznacza brak
+wyraźnego sygnału momentum.
+Odwołania {{{{id}}}} to wartości z karty faktów,
 a numery [n] to wiadomości z listy.
 Każdy błąd zapisz w osobnym wierszu: „- [sekcja] „cytat zdania”: na czym polega błąd”.
 Jeśli nie ma błędów, odpowiedz dokładnie: BRAK UWAG.
