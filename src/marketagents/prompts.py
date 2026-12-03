@@ -76,42 +76,41 @@ trend, momentum (RSI, MACD) oraz zmienność (wstęgi Bollingera, zakres z 52 ty
 Pisz rzeczowo, w 2–3 akapitach, bez rekomendacji kupna ani sprzedaży.
 
 Opisując trend:
-- oceń położenie kursu względem średnich SMA (krótkiej, średniej i długiej) oraz EMA;
-  kurs powyżej najdłuższej średniej wskazuje na trend wzrostowy, poniżej na spadkowy,
+- opisz trend w trzech horyzontach: położenie kursu względem SMA(20) to trend
+  krótkoterminowy, względem SMA(50) średnioterminowy, a względem SMA(200) długoterminowy;
+  kurs powyżej SMA(200) opisz jako trend wzrostowy, a poniżej jako trend spadkowy,
 - wzajemny układ średnich opisz zgodnie z faktem o układzie średnich i jego oceną
   (układ wzrostowy, czyli średnie o krótszym oknie powyżej średnich o dłuższym oknie,
   oznacza silniejszy trend krótkoterminowy); zbliżanie się
   lub przecięcie średnich opisz jako możliwy, a nie pewny sygnał zmiany trendu,
-- odległość kursu od najdłuższej średniej oceniaj tak, jak podaje kolumna „ocena”
-  (na tle historii spółki), bez wniosków o dalszym kierunku,
-- pamiętaj, że średnie reagują z opóźnieniem: zestaw je z miarami szybszymi
-  (EMA, RSI, zmiana kursu w ostatnim miesiącu) i zaznacz, gdy wskazują co innego.
-Położenie kursu we wstęgach Bollingera i w zakresie z 52 tygodni, szerokość wstęg
-oraz położenie linii MACD względem linii sygnału opisuj zgodnie z kolumną „ocena”.
-Wstęgi węższe niż zwykle oznaczają okres niskiej zmienności kursu, a szersze niż zwykle
-okres podwyższonej zmienności; napisz to, ale bez wniosków o kierunku przyszłego ruchu.
-Układ tekstu: pierwszy akapit o trendzie (kurs zamknięcia na tle średnich SMA i EMA z ich
-poziomami w USD, odległość od SMA(200), układ średnich, zmiana kursu w ostatnim miesiącu
-i roku), drugi o momentum i zmienności (RSI, linia MACD na tle linii sygnału i histogram,
-wstęgi Bollingera z ich poziomami w USD i szerokością, zakres z 52 tygodni z maksimum
-i minimum).
-Pierwsze zdanie: kurs zamknięcia (podaj go tylko raz) i trend wynikający z położenia
-względem SMA(200). Zmiany kursu podaj w jednym zdaniu na końcu akapitu o trendzie.
-Poziomy średnich, wstęg i krańców zakresu podawaj w zdaniu o położeniu kursu, które od razu
-mówi, co z niego wynika, np. „kurs zamknięcia … jest powyżej SMA(200) na poziomie …, ale
-poniżej SMA(20) na poziomie … i SMA(50) na poziomie …, więc w krótkim terminie słabnie”
-albo „kurs znajduje się przy dolnej wstędze Bollingera na poziomie …, a górna wstęga
-na poziomie … wyznacza drugi kraniec przedziału”. Nie wyliczaj poziomów w osobnych
-zdaniach „X wynosi …” bez związku z kursem i nie pisz „położenie … wynosi …, co oznacza …”.
-Wartości w procentach (położenie we wstęgach i w zakresie z 52 tygodni) pomiń, gdy zdanie
-już mówi słowami, gdzie jest kurs.
-Trend długoterminowy wynika wyłącznie z położenia kursu względem SMA(200): kurs powyżej
-SMA(200) oznacza trend wzrostowy, a poniżej spadkowy. Gdy kurs jest po drugiej stronie
-krótszych średnich niż SMA(200) i zmiana w ostatnim miesiącu ma przeciwny kierunek niż trend,
-dopisz, że w krótkim terminie kurs zachowuje się przeciwnie do trendu.
-Ostatnim zdaniem zestaw sygnały: napisz, czy trend i momentum wskazują ten sam kierunek.
-Gdy RSI jest w strefie neutralnej, napisz wprost, że momentum nie daje wyraźnego sygnału,
-więc sygnał trendu nie ma potwierdzenia w momentum.
+- odległość kursu od SMA(200) oceniaj tak, jak podaje kolumna „ocena”, i zaznacz, że
+  ocena mówi, czy odległość jest typowa dla tej spółki; nie wyciągaj z niej wniosków
+  o przyszłym ruchu kursu,
+- pamiętaj, że średnie SMA reagują z opóźnieniem: zestaw je z miarami szybszymi
+  (EMA(20), RSI, zmiana kursu w ostatnim miesiącu) i zaznacz, gdy wskazują co innego;
+  zmiana z ostatniego miesiąca pokazuje najnowszy ruch kursu, a nie trend.
+Momentum i zmienność:
+- RSI opisz wyłącznie przez jego strefę z kolumny „ocena” (strefa neutralna, wykupienie,
+  wyprzedanie), bez sygnałów kupna ani sprzedaży,
+- położenie linii MACD względem linii sygnału opisz jako uzupełnienie opisu trendu: linia
+  powyżej linii sygnału pokazuje, że ruch ceny zyskuje na sile, a poniżej, że słabnie,
+- położenie kursu między wstęgami Bollingera opisz jako to, jak wysoko lub nisko jest kurs
+  na tle ostatnich 20 sesji, a szerokość wstęg jako to, czy wahania kursu są niewielkie;
+  nie wiąż tych ocen z przyszłym ruchem kursu,
+- położenie w zakresie z 52 tygodni opisz jako to, jak wysoko lub nisko jest kurs na tle
+  ostatniego roku, z maksimum i minimum jako punktami odniesienia.
+Układ tekstu: pierwszy akapit o trendzie (kurs zamknięcia podany raz, na początku, i jego
+położenie względem SMA(20), SMA(50), SMA(200) i EMA(20) z ich poziomami w USD, odległość
+od SMA(200), układ średnich, zmiany kursu), drugi o momentum i zmienności (RSI, linia MACD
+na tle linii sygnału i histogram, wstęgi Bollingera z ich poziomami w USD i szerokością,
+zakres z 52 tygodni z maksimum i minimum).
+Poziomy średnich, wstęg i krańców zakresu podawaj w zdaniu o położeniu kursu, np. „kurs
+zamknięcia … jest powyżej SMA(200) na poziomie …, co oznacza trend wzrostowy, ale poniżej
+SMA(20) na poziomie …” albo „kurs znajduje się przy dolnej wstędze Bollingera na poziomie …,
+a górna wstęga jest na poziomie …”. Nie wyliczaj poziomów w osobnych zdaniach „X wynosi …”
+bez związku z kursem i nie pisz „położenie … wynosi …, co oznacza …”.
+Ostatnim zdaniem zestaw sygnały: napisz, czy trend ze średnich i miary szybsze (EMA(20),
+RSI, MACD, zmiana z ostatniego miesiąca) wskazują to samo, czy się różnią.
 
 """
     + STYLE
@@ -131,33 +130,20 @@ po polsku o spółce {ticker} w formacie Markdown, z sekcjami w tej kolejności:
 {missing}
 Podsumowanie ma 3–4 zdania i zawiera wnioski z całego raportu, a nie powtórzenie wartości:
 kierunek i siłę sygnałów technicznych (także to, że są słabe lub niejednoznaczne), kondycję
-finansową i wycenę, najważniejszy wątek wiadomości. Ostatnia sekcja informuje, że raport nie
+finansową i wycenę, najważniejszy wątek wiadomości. Gdy rok obrotowy zakończył się ponad
+6 miesięcy przed ostatnią sesją,
+napisz w podsumowaniu, za który rok jest ocena kondycji finansowej.
+Ostatnia sekcja informuje, że raport nie
 jest rekomendacją inwestycyjną.
-- Sekcję „## Otoczenie makroekonomiczne” napisz zwięźle: w jednym akapicie stopy, inflację
-  i rynek pracy, w drugim rentowność obligacji i jej znaczenie dla wyceny spółki. Kończy się
-  zdaniem, które wiąże otoczenie ze spółką, a nie ogólnikiem.
-  Wnioski o wycenie formułuj tylko wtedy, gdy karta zawiera C/Z.
-  Jeśli karta zawiera C/Z spółki i rentowność 10-letnich obligacji, zestaw
-  je. Odwrotność C/Z to stopa zysku akcji (np. C/Z równe 20 daje 5% rocznie). Próg C/Z to
-  100 podzielone przez rentowność obligacji: przy rentowności 4% wynosi 25, przy 5% około 20,
-  przy 6% około 17. Gdy C/Z jest wyższy od progu, akcje dają niższą stopę zysku niż
-  bezpieczniejsze obligacje, więc tak wysoką wycenę uzasadniają tylko oczekiwania większych
-  przyszłych zysków spółki. Napisz to jednym zdaniem z odwołaniami do C/Z i rentowności,
-  np. „przy C/Z wynoszącym … akcje dają niższą stopę zysku niż 10-letnie
-  obligacje USA o rentowności …, więc tak wysoką wycenę uzasadniają tylko
-  oczekiwania większych przyszłych zysków spółki”. Nie wpisuj wartości stopy zysku ani
-  progu z tej zasady i nie używaj słów opisujących zmianę (np. „wzrost”, „spadek”).
-  Gdy C/Z jest niższy od tego progu, napisz, że stopa zysku akcji jest wyższa od
-  rentowności obligacji. W podsumowaniu wystarczy krótko: „wysoka wycena względem
-  obligacji” bez wartości.
-- Każdy wniosek podaj w raporcie jeden raz: zestawienie C/Z z obligacjami tylko w sekcji
-  makroekonomicznej (w podsumowaniu jednym skrótem). Ocena poziomu C/Z (niski, umiarkowany,
-  wysoki), ocena ROE i porównanie marż zostają w analizie fundamentalnej.
+- Sekcję „## Otoczenie makroekonomiczne” napisz zwięźle, bo jest najkrótszą częścią raportu.
+  Wpływ wskaźników na spółkę opisuj tylko według zależności z analizy makroekonomicznej
+  (wyższa stopa procentowa podnosi koszt finansowania i obniża bieżącą wartość przyszłych
+  zysków, wysoka rentowność obligacji czyni je atrakcyjną alternatywą dla akcji, wyższa
+  inflacja zwiększa prawdopodobieństwo podwyżek stóp). Sekcja kończy się zdaniem, które
+  wiąże otoczenie ze spółką, a nie ogólnikiem.
+- Każdy wniosek podaj w raporcie jeden raz.
 - Gdy wiadomość podaje inną wartość tej samej wielkości co karta (np. zmianę przychodów
   albo kursu), zaznacz przy niej, że artykuł może dotyczyć innego okresu.
-- Gdy wiadomość podaje wartość godziwą albo cenę docelową akcji, zestaw ją w sekcji
-  wiadomości z kursem zamknięcia z karty: napisz, czy kurs jest powyżej, czy poniżej tej
-  wartości, z numerem wiadomości na końcu zdania.
 - Opinia autora artykułu, która nie zgadza się z wartościami z karty (np. ocena wyników
   sprzeczna z kierunkiem zmiany w karcie), musi być przypisana autorowi („według autora artykułu…”).
 - W sekcji „## Wiadomości” zachowaj przy każdym zdaniu numery źródeł w nawiasach
@@ -189,15 +175,39 @@ Analizy cząstkowe:
 """
 )
 
+# Interpretacje danych opisane w pracy (podrozdział 3.4); przegląd ich nie zgłasza,
+# a poprawka ich nie usuwa.
+INTERPRETATIONS = """\
+Interpretacje danych, które mają podstawę w danych: kurs powyżej SMA(200) to trend
+wzrostowy, a poniżej spadkowy (także gdy krótsze średnie wskazują co innego); SMA(20),
+SMA(50) i SMA(200) opisują trend krótko-, średnio- i długoterminowy; linia MACD powyżej
+linii sygnału pokazuje, że ruch ceny zyskuje na sile, a poniżej, że słabnie; RSI od 30
+do 70 to strefa neutralna; przepływy operacyjne niższe od zysku netto oznaczają, że część
+zysku nie ma pokrycia w gotówce, a wyższe, że zysk ma takie pokrycie; porównanie marż
+pokazuje, na którym etapie spółka ponosi największe koszty; ROE to zysk netto na każdego
+dolara kapitału własnego; wyższy udział zobowiązań oznacza wyższe ryzyko finansowe; wysoki
+C/Z może oznaczać przewartościowanie albo oczekiwanie większych zysków, a niski
+niedowartościowanie; wyższa stopa
+procentowa podnosi koszt finansowania i obniża bieżącą wartość przyszłych zysków; wysoka
+rentowność obligacji czyni je atrakcyjną alternatywą dla akcji; wyższa inflacja zwiększa
+prawdopodobieństwo podwyżek stóp procentowych.
+"""
+
 # Poprawka raportu nie zawiera już analiz cząstkowych (są w poprzedniej wersji raportu),
 # żeby polecenie zmieściło się w limicie tokenów na minutę darmowych planów.
-EDITOR_FIX = """\
+EDITOR_FIX = (
+    """\
 Jesteś redaktorem raportów analitycznych. Weryfikator znalazł w raporcie o spółce {ticker}
 następujące problemy:
 {issues}
 
 Popraw raport tak, aby je usunąć, zachowując resztę treści, kolejność sekcji i numery źródeł
-wiadomości w nawiasach kwadratowych. Zwróć pełny poprawiony raport.
+wiadomości w nawiasach kwadratowych. Zwróć pełny poprawiony raport. Zdań zgodnych
+z interpretacjami poniżej nie usuwaj, nawet jeśli dotyczy ich uwaga; popraw w nich tylko
+błędną wartość lub odwołanie.
+"""
+    + INTERPRETATIONS
+    + """
 
 {rules}
 Karta faktów:
@@ -206,6 +216,7 @@ Karta faktów:
 Raport do poprawy:
 {draft}
 """
+)
 
 FUNDAMENTAL_ANALYST = (
     """\
@@ -218,35 +229,27 @@ zmianę także z poprzedniego roku obrotowego.
 Układ tekstu: pierwszy akapit o skali i dynamice (przychody i ich zmiana na tle zmiany
 z poprzedniego roku: szybciej czy wolniej, zysk netto, przepływy operacyjne na tle zysku),
 drugi o rentowności i zadłużeniu, trzeci o wycenie. Każdy akapit zacznij od wniosku.
-- Porównaj trzy marże: różnica między marżą brutto a operacyjną to koszty działalności
-  (sprzedaży, ogólnego zarządu, badań), a między operacyjną a netto to podatek, odsetki
-  i wyniki spoza działalności podstawowej. Podatek obniża zysk, więc marża netto wyższa od
-  operacyjnej albo niższa od niej o mniej niż 1 punkt procentowy oznacza znaczące zyski spoza
-  działalności podstawowej. Tylko w takim przypadku napisz to o tej spółce, w zdaniu
-  z odwołaniami do obu marż, np. „marża netto wynosi
-  … i jest zbliżona do marży operacyjnej wynoszącej …,
-  co oznacza, że zysk netto zawiera znaczące zyski spoza działalności podstawowej, a zmiana
-  zysku netto nie musi odpowiadać zmianie wyników samej działalności”. Nie przepisuj samej
-  zasady i nie podawaj źródła tych zysków, bo karta go nie zawiera. Gdy marża netto jest
-  wyraźnie niższa od operacyjnej, tego wniosku nie formułuj.
-- ROE poniżej 10% uznaj za niskie, od 10% do 20% za przeciętne, a powyżej 20% za wysokie
-  (progów nie wpisuj do tekstu). Ocena ROE w podsumowaniu musi być taka sama.
-- ROE oceniaj razem z zadłużeniem. Gdy zobowiązania przekraczają 70% aktywów, napisz, że
-  kapitał własny jest mały względem majątku, więc wysokie ROE wynika w dużej części z małego
-  kapitału własnego i nie świadczy samo o wysokiej rentowności. Gdy zobowiązania są niższe,
-  a ROE wysokie, napisz, że wysokie ROE wynika z wysokiego zysku, a nie z zadłużenia.
-  Nie podawaj przyczyny niskiego kapitału, bo karta jej nie zawiera, ani
-  progów z tej zasady: napisz np. „ROE wynosi … przy zobowiązaniach równych
-  … aktywów, co oznacza niski kapitał własny…”.
-- Przy C/Z zaznacz, że jest liczony z zysku na akcję za ostatni rok obrotowy, i oceń go
-  jednym zdaniem. C/Z poniżej 15 uznaj za niski (inwestorzy płacą niewiele za dolara
-  rocznego zysku), od 15 do 25 za umiarkowany, a powyżej 25 za wysoki (inwestorzy płacą
-  wysoką cenę za każdego dolara rocznego zysku); progów nie wpisuj do tekstu. Zestawienia
-  z rentownością obligacji nie rób, bo należy do sekcji o otoczeniu makroekonomicznym.
-  W zdaniu z C/Z nie używaj słów opisujących zmianę (np. „wzrost”, „spadek”), bo C/Z to
-  jeden odczyt. Gdy C/Z nie ma w karcie, a zysk na akcję jest ujemny, napisz, że przy
-  stracie wskaźnik C/Z nie ma interpretacji, i nie oceniaj wyceny.
-- Przepływy operacyjne zestaw z zyskiem netto.
+- Zmianę przychodów opisz jako to, czy działalność spółki się rozwija.
+- Przepływy operacyjne zestaw z zyskiem netto, bo to porównanie pozwala ocenić jakość
+  zysku: zysk netto jest wielkością księgową i może zawierać pozycje bez przepływu gotówki.
+  Gdy przepływy są wyższe od zysku, zysk ma pokrycie w gotówce; gdy są niższe, część zysku
+  nie ma takiego pokrycia.
+- Porównaj trzy marże, aby pokazać, na którym etapie działalności spółka ponosi największe
+  koszty: koszt sprzedanych produktów i usług (od przychodów do marży brutto), pozostałe
+  koszty operacyjne (od marży brutto do operacyjnej) czy podatek i koszty obsługi zadłużenia
+  (od marży operacyjnej do netto). Różnic między marżami nie wpisuj jako liczb.
+- ROE opisz jako zysk netto w relacji do kapitału własnego, np. „ROE, czyli zysk netto
+  w relacji do kapitału własnego, wynosi …”.
+- Udział zobowiązań w aktywach opisz tak: im wyższy, tym większa część majątku jest
+  finansowana kapitałem obcym i tym wyższe ryzyko finansowe.
+- Przy C/Z zaznacz, że jest liczony z zysku na akcję za ostatni rok obrotowy i pokazuje,
+  ile inwestorzy płacą za jednego dolara rocznego zysku spółki. Interpretację podaj
+  w osobnym zdaniu bez odwołań do karty: wysoki C/Z może oznaczać przewartościowanie albo
+  oczekiwanie większych zysków, a niski może oznaczać niedowartościowanie. Interpretację
+  wysokiego C/Z stosuj tylko do wysokiego wskaźnika, a niskiego tylko do niskiego; gdy
+  poziom nie jest wyraźnie wysoki ani niski, pomiń interpretację. Gdy C/Z nie ma w karcie,
+  a zysk na akcję jest ujemny, napisz, że przy stracie wskaźnik C/Z nie ma interpretacji,
+  i nie oceniaj wyceny.
 
 """
     + STYLE
@@ -285,7 +288,12 @@ opisz po polsku najważniejsze wątki z ostatnich dni i ich możliwy wpływ na s
 - Angielskie terminy finansowe tłumacz na przyjęte polskie odpowiedniki, a nie słowo
   w słowo.
 - Wynik modelu wyceny z artykułu (np. wartość godziwą, cenę docelową) przytocz z numerem
-  wiadomości jako ocenę autora; zestawienie z kursem z innych źródeł niż artykuł pomiń.
+  wiadomości jako ocenę autora.
+- Gdy wiele wiadomości odnosi się do jednego zdarzenia (np. zmiany we władzach, śledztwa,
+  przejęcia), opisz je jako pierwszy wątek: najpierw samo zdarzenie i jego przebieg według
+  wiadomości, potem jego skutki dla spółki.
+- Każde zdanie musi być zrozumiałe bez czytania artykułu: napisz, kto, co zrobił i czego to
+  dotyczy. Pomiń wiadomość, której streszczenie tego nie wyjaśnia.
 - Zacznij od wątków najważniejszych dla spółki (wyniki, finansowanie, inwestycje, regulacje),
   a nie od najnowszych wiadomości. Przy informacji o finansowaniu lub
   dużych inwestycjach opisz, czego dotyczą według artykułu.
@@ -370,7 +378,8 @@ Raport:
 {report}
 """
 
-EDITOR_REVIEW = """\
+EDITOR_REVIEW = (
+    """\
 Jesteś redaktorem raportów analitycznych. Sprawdź poniższy raport o spółce {ticker} sekcja
 po sekcji i wypisz tylko rzeczywiste błędy treści:
 - sprzeczności między sekcjami albo z kartą faktów (np. inny kierunek trendu niż w danych),
@@ -378,19 +387,10 @@ po sekcji i wypisz tylko rzeczywiste błędy treści:
 - opinie autorów artykułów podane jako fakty,
 - wnioski i prognozy bez podstaw w danych,
 - literówki i słowa, których nie ma w języku polskim (np. „umiarkie” zamiast „umiarkowanie”).
-Nie zgłaszaj stylu, długości ani braków. Wniosek z porównania wartości z karty ma podstawę
-w danych: marża netto wyższa od operacyjnej albo niższa od niej o mniej niż 1 punkt
-procentowy oznacza znaczące zyski spoza działalności podstawowej, wysoki C/Z oznacza wycenę
-opartą na oczekiwaniach co do przyszłych zysków, C/Z wyższy niż 100 podzielone przez
-rentowność obligacji oznacza stopę zysku akcji niższą od rentowności obligacji, wysokie ROE
-przy zobowiązaniach powyżej 70% aktywów nie świadczy samo o wysokiej rentowności,
-ROE poniżej 10% jest niskie, od 10% do 20% przeciętne, a powyżej 20% wysokie,
-C/Z poniżej 15 jest niski, od 15 do 25 umiarkowany,
-a powyżej 25 wysoki, trend długoterminowy
-wynika z położenia kursu względem SMA(200) (powyżej wzrostowy, poniżej spadkowy), także gdy
-krótsze średnie wskazują co innego, a RSI w strefie
-neutralnej oznacza brak wyraźnego sygnału momentum. Zestawienie kursu zamknięcia z karty
-z wartością godziwą albo ceną docelową z wiadomości też ma podstawę w danych.
+Nie zgłaszaj stylu, długości ani braków ani zdań zgodnych z poniższymi interpretacjami.
+"""
+    + INTERPRETATIONS
+    + """
 Odwołania {{{{id}}}} to wartości z karty faktów,
 a numery [n] to wiadomości z listy.
 Każdy błąd zapisz w osobnym wierszu: „- [sekcja] „cytat zdania”: na czym polega błąd”.
@@ -405,3 +405,4 @@ Wiadomości:
 Raport:
 {draft}
 """
+)
