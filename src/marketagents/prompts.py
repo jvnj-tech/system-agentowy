@@ -64,6 +64,8 @@ Opisując trend:
   (EMA, RSI, zmiana kursu w ostatnim miesiącu) i zaznacz, gdy wskazują co innego.
 Położenie kursu we wstęgach Bollingera i w zakresie z 52 tygodni, szerokość wstęg
 oraz położenie linii MACD względem linii sygnału opisuj zgodnie z kolumną „ocena”.
+Wstęgi węższe niż zwykle oznaczają okres niskiej zmienności kursu, a szersze niż zwykle
+okres podwyższonej zmienności; napisz to, ale bez wniosków o kierunku przyszłego ruchu.
 Ostatnim zdaniem zestaw sygnały: napisz, czy trend i momentum wskazują ten sam kierunek.
 Gdy RSI jest w strefie neutralnej, napisz wprost, że momentum nie daje wyraźnego sygnału,
 więc sygnał trendu nie ma potwierdzenia w momentum.
@@ -86,9 +88,27 @@ jest rekomendacją inwestycyjną.
 - Sekcja „## Otoczenie makroekonomiczne” kończy się zdaniem, które wiąże otoczenie ze spółką,
   a nie ogólnikiem. Wnioski o wycenie formułuj tylko wtedy, gdy karta zawiera C/Z.
   Jeśli karta zawiera C/Z spółki i rentowność 10-letnich obligacji, zestaw
-  je: wysoki C/Z przy wysokiej rentowności obligacji oznacza, że akcje są wyceniane wysoko,
-  choć obligacje dają wysoki dochód, więc wycena opiera się na oczekiwaniach co do przyszłych
-  zysków spółki. W tym zdaniu nie używaj słów opisujących zmianę (np. „wzrost”, „spadek”).
+  je. Odwrotność C/Z to stopa zysku akcji (np. C/Z równe 20 daje 5% rocznie). Gdy C/Z jest
+  wyższy niż 100 podzielone przez rentowność obligacji, akcje dają niższą stopę zysku niż
+  bezpieczniejsze obligacje, więc tak wysoką wycenę uzasadniają tylko oczekiwania większych
+  przyszłych zysków spółki. Napisz to jednym zdaniem z odwołaniami do C/Z i rentowności,
+  np. „przy C/Z wynoszącym {{pe_ratio}} akcje dają niższą stopę zysku niż 10-letnie
+  obligacje USA o rentowności {{macro_10y}}, więc tak wysoką wycenę uzasadniają tylko
+  oczekiwania większych przyszłych zysków spółki”. Nie wpisuj wartości stopy zysku ani
+  progu z tej zasady i nie używaj słów opisujących zmianę (np. „wzrost”, „spadek”).
+  Gdy C/Z jest niższy od tego progu, napisz, że stopa zysku akcji jest wyższa od
+  rentowności obligacji. W podsumowaniu wystarczy krótko: „wysoka wycena względem
+  obligacji” bez wartości.
+- Każdy wniosek podaj w raporcie jeden raz: wniosek o wycenie względem obligacji tylko
+  w sekcji makroekonomicznej (w podsumowaniu jednym skrótem), nie powtarzaj go w analizie
+  fundamentalnej.
+- Gdy wiadomość podaje inną wartość tej samej wielkości co karta (np. zmianę przychodów
+  albo kursu), zaznacz przy niej, że artykuł może dotyczyć innego okresu.
+- Gdy wiadomość podaje wartość godziwą albo cenę docelową akcji, zestaw ją w sekcji
+  wiadomości z kursem zamknięcia z karty: napisz, czy kurs jest powyżej, czy poniżej tej
+  wartości, z numerem wiadomości na końcu zdania.
+- Opinia autora artykułu, która nie zgadza się z wartościami z karty (np. „słabe zyski” przy
+  dodatniej zmianie zysku netto), musi być przypisana autorowi („według autora artykułu…”).
 - W sekcji „## Wiadomości” zachowaj przy każdym zdaniu numery źródeł w nawiasach
   kwadratowych, np. [2], dokładnie tak jak w analizie wiadomości.
 - Zachowaj z analiz cząstkowych zestawienie sygnałów technicznych, porównanie marż, opis
@@ -98,7 +118,9 @@ jest rekomendacją inwestycyjną.
 - Sekcje nie mogą przeczyć sobie nawzajem ani karcie faktów.
 - W sekcji ograniczeń opisz konkretne ograniczenia tej analizy (np. brakujące dane, dane
   roczne zamiast kwartalnych, wiadomości opisane na podstawie nagłówków i streszczeń).
-  Zakres dat danych zostanie dopisany automatycznie.
+  Zakres dat danych zostanie dopisany automatycznie. Nie wymieniaj wskaźników, których
+  analiza nie obejmuje, nie wspominaj karty faktów i nie powtarzaj braku C/Z, jeśli kod
+  dopisuje go w zakresie danych.
 Zwróć wyłącznie treść raportu.
 
 {rules}
@@ -145,9 +167,16 @@ zmianę także z poprzedniego roku obrotowego.
   zysku netto nie musi odpowiadać zmianie wyników samej działalności”. Nie przepisuj samej
   zasady i nie podawaj źródła tych zysków, bo karta go nie zawiera. Gdy marża netto jest
   wyraźnie niższa od operacyjnej, tego wniosku nie formułuj.
-- Przy C/Z zaznacz, że jest liczony z zysku na akcję za ostatni rok obrotowy, i oceń go:
-  wysoki C/Z oznacza, że inwestorzy płacą wysoką cenę za każdego dolara rocznego zysku,
-  czyli wycena opiera się na oczekiwaniach co do przyszłych zysków. W zdaniu z C/Z nie używaj
+- ROE oceniaj razem z zadłużeniem. Gdy ROE przekracza 50% albo zobowiązania przekraczają
+  70% aktywów, napisz, że kapitał własny jest niski względem zysku i majątku, więc wysokie
+  ROE wynika w dużej części z małego kapitału własnego i nie świadczy samo o wysokiej
+  rentowności. Nie podawaj przyczyny niskiego kapitału, bo karta jej nie zawiera, ani
+  progów z tej zasady: napisz np. „ROE wynosi {{fy_roe}} przy zobowiązaniach równych
+  {{fy_liabilities_to_assets}} aktywów, co oznacza niski kapitał własny…”.
+- Przy C/Z zaznacz, że jest liczony z zysku na akcję za ostatni rok obrotowy, i oceń go
+  jednym zdaniem: wysoki C/Z oznacza, że inwestorzy płacą wysoką cenę za każdego dolara
+  rocznego zysku. Zestawienia z rentownością obligacji nie rób, bo należy do sekcji
+  o otoczeniu makroekonomicznym. W zdaniu z C/Z nie używaj
   słów opisujących zmianę (np. „wzrost”, „spadek”), bo C/Z to jeden odczyt. Gdy C/Z nie ma
   w karcie, a zysk na akcję jest ujemny, napisz, że przy stracie wskaźnik C/Z nie ma
   interpretacji, i nie oceniaj wyceny.
@@ -178,6 +207,10 @@ opisz po polsku najważniejsze wątki z ostatnich dni i ich możliwy wpływ na s
 - Artykuły komentatorskie (nagłówek z oceną, poradą, pytaniem, porównaniem „vs.”, słowami
   „could”, „why I'd buy” albo z przypisaniem „per …”) przytaczaj wyłącznie jako opinię
   autora („według autora artykułu…”), z numerem wiadomości, a nie jako fakt.
+- Angielskie terminy tłumacz na przyjęte polskie odpowiedniki, np. „fair value” jako
+  „wartość godziwa”, „analyst model” jako „model analityków”; nie tłumacz słowo w słowo.
+- Wynik modelu wyceny z artykułu (np. wartość godziwą, cenę docelową) przytocz z numerem
+  wiadomości jako ocenę autora; zestawienie z kursem z innych źródeł niż artykuł pomiń.
 - Zacznij od wątków najważniejszych dla spółki (wyniki, finansowanie, inwestycje, regulacje),
   a nie od najnowszych wiadomości. Przy informacji o finansowaniu (np. emisji obligacji) lub
   dużych inwestycjach opisz, czego dotyczą według artykułu.
@@ -269,8 +302,11 @@ po sekcji i wypisz tylko rzeczywiste błędy treści:
 Nie zgłaszaj stylu, długości ani braków. Wniosek z porównania wartości z karty ma podstawę
 w danych: marża netto wyższa od operacyjnej albo niższa od niej o mniej niż 1 punkt
 procentowy oznacza znaczące zyski spoza działalności podstawowej, wysoki C/Z oznacza wycenę
-opartą na oczekiwaniach co do przyszłych zysków, a RSI w strefie neutralnej oznacza brak
-wyraźnego sygnału momentum.
+opartą na oczekiwaniach co do przyszłych zysków, C/Z wyższy niż 100 podzielone przez
+rentowność obligacji oznacza stopę zysku akcji niższą od rentowności obligacji, wysokie ROE
+przy niskim kapitale własnym nie świadczy samo o wysokiej rentowności, a RSI w strefie
+neutralnej oznacza brak wyraźnego sygnału momentum. Zestawienie kursu zamknięcia z karty
+z wartością godziwą albo ceną docelową z wiadomości też ma podstawę w danych.
 Odwołania {{{{id}}}} to wartości z karty faktów,
 a numery [n] to wiadomości z listy.
 Każdy błąd zapisz w osobnym wierszu: „- [sekcja] „cytat zdania”: na czym polega błąd”.
