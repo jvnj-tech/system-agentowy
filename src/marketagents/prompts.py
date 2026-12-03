@@ -272,6 +272,18 @@ Karta faktów:
 """
 )
 
+# Forma tekstu analityka wiadomości. Analityk nie dostaje wartości z karty faktów, więc
+# wskazówki o podawaniu wartości (STYLE) go nie dotyczą: przy nich wstawiał w zdanie o kursie
+# odwołanie do symbolu spółki („kurs … wynosi {{ticker}}”).
+NEWS_STYLE = """\
+Forma tekstu:
+- Każdy akapit zacznij od zdania z najważniejszym wątkiem i numerem wiadomości, a potem opisz
+  jego szczegóły.
+- Nie podawaj kursu ani innych wartości z karty faktów; jedynym odwołaniem, którego możesz
+  użyć, jest symbol spółki, i to tylko jako jej nazwa.
+- Unikaj sformułowań urzędowych i kalek oraz zdań bez treści.
+"""
+
 NEWS_ANALYST = (
     """\
 Jesteś analitykiem wiadomości rynkowych. Na podstawie poniższych newsów o spółce {ticker}
@@ -316,7 +328,7 @@ opisz po polsku najważniejsze wątki z ostatnich dni i ich możliwy wpływ na s
   zamiast liczby nie pisz ogólników („określony poziom”, „na dany rok”): pomiń tę informację.
 
 """
-    + STYLE
+    + NEWS_STYLE
     + """
 {rules}
 Karta faktów:
